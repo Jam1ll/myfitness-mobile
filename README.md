@@ -1,5 +1,7 @@
 # MyFitness Mobile
 
+[Click here to go to the backend repo](https://github.com/Jam1ll/myfitness-backend)
+
 A modern, cross-platform mobile application for managing fitness routines and exercises. Built with React Native and Expo, this app serves as the frontend client for the MyFitness microservices ecosystem.
 
 ## Features
